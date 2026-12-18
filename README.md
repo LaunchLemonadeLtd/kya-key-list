@@ -26,5 +26,5 @@ The SHA-256 of each key's SubjectPublicKeyInfo:
 |---|---|---|
 | 0 | `45c5b8c1ce03443ecf298b3d6055a87d987b35dcd4a0bd761bc7deb2cae65b26` | 18 Dec 2026 |
 
-These fingerprints are also published at https://verify.launchlemonade.app. If the two places
-disagree, trust neither until KYA says which is right.
+These fingerprints will also be published at https://verify.launchlemonade.app (not live yet).
+If the two places disagree, trust neither until KYA says which is right.
